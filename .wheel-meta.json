@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1058,
+  "structure": "umbrella",
+  "slug": "perthhomeloanbroker-com-151",
+  "project": "finance-broker-perth-899744392fcd32de421f1ce139b4aa12cf2f11b9",
+  "parent_t1_ref": "perthhomeloanbroker.com-010",
+  "node_role": "buffer",
+  "money_target": "perthhomeloanbroker.com.au",
+  "primary_kw": "finance broker perth",
+  "intended_url": "https://sitesau.github.io/perthhomeloanbroker-com-151/",
+  "tier": "T2",
+  "writeback_nonce": "5057da37adcb9c87",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/finance-broker-perth-010/",
+      "anchor": "Finance Broker Perth: A Practical Borrower Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
